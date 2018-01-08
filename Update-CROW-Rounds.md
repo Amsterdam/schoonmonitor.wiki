@@ -22,7 +22,7 @@ docker-compose up database
 6. Add password for login to objectstore
 
 ``
-SET ENV EXTERN_DATASERVICES_PASSWORD=####
+export EXTERN_DATASERVICES_PASSWORD=####
 ```
 
 6 start importer
