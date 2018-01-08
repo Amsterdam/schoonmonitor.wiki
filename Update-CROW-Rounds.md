@@ -16,7 +16,11 @@ python downloadRounds.py results
 docker-compose build database
 docker-compose up database
 ```
-3. go to importer, run 
+3. Go to importer
+
+Create auth.conf file with use of the example file for objectstore login credentials
+
+4. Run objectstore downloader
 ```
 python download_from_objectstore.py dev data
 ```
