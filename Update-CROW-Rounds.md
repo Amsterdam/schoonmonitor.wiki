@@ -21,7 +21,7 @@ docker-compose up database
 ## Docker way (fastest)
 6. Add password for login to objectstore
 
-``
+```
 export EXTERN_DATASERVICES_PASSWORD=####
 ```
 
