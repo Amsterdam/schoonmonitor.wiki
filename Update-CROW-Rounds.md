@@ -10,14 +10,29 @@ python downloadRounds.py results
 ```
 3. copy new files to objectstore dataservice_extern with FileZilla and solve moved columns issue in new rounds.
 
+4. Go to importer
 
-4. start a docker postgres db by using:
+5. start a docker postgres db by using:
 ```
 docker-compose build database
 docker-compose up database
 ```
-3. Go to importer
 
+## Docker way (fastest)
+6. Add password for login to objectstore
+
+``
+SET ENV EXTERN_DATASERVICES_PASSWORD=####
+```
+
+6 start importer
+
+```
+docker-compose build importer
+docker-compose up database
+```
+
+## Or use the non docker way
 Create auth.conf file with use of the example file for objectstore login credentials
 
 4. Run objectstore downloader
