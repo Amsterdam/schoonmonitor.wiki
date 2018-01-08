@@ -7,10 +7,31 @@ git clone https://github.com/Amsterdam/schoonmonitor.git
 cd crowdownloader
 pip install requirements.txt
 python downloadRounds.py results
+
+3. copy new files to objectstore dataservice_extern and solve moved columns issue in new rounds.
+
 ```
-3. start a docker postgres db by using:
+4. start a docker postgres db by using:
 ```
 docker-compose build database
 docker-compose up database
 ```
-3. go to importer, run load_xls_pg
+3. go to importer, run 
+```
+python download_from_objectstore.py dev data
+```
+
+4. Run importer to PG
+```
+python load_xls_pg.py dev data
+```
+5 Run additional sql (add area codes)
+```
+python additional_sql.py dev
+```
+
+6. Open DBeaver and save crowscorestotaal as CSV with ; and header
+
+7. Open Tableau dashboard and replace data source with new csv. 
+
+8. Save
