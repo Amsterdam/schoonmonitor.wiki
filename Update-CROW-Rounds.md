@@ -7,10 +7,10 @@ git clone https://github.com/Amsterdam/schoonmonitor.git
 cd crowdownloader
 pip install requirements.txt
 python downloadRounds.py results
-
-3. copy new files to objectstore dataservice_extern and solve moved columns issue in new rounds.
-
 ```
+3. copy new files to objectstore dataservice_extern with FileZilla and solve moved columns issue in new rounds.
+
+
 4. start a docker postgres db by using:
 ```
 docker-compose build database
